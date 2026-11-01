@@ -1,0 +1,15 @@
+=== mini-GPT варіанти ===
+variant,context_len,embed_dim,n_heads,n_layers,max_iters,best_iter,val_loss
+minigpt_v1,64,128,4,4,8000,7999,5.21222734451294
+minigpt_v2,128,256,8,6,8000,7999,4.433233261108398
+
+=== Порівняння NER-моделей ===
+model,params,inference_sec,precision,recall,f1
+EvanD/xlm-roberta-base-ukrainian-ner-ukrner,277459977,0.18,0.742,0.719,0.73
+ukr-models/uk-ner,109475335,0.31,1.0,0.969,0.984
+
+=== Експерименти з налаштуваннями (ukr-models/uk-ner) ===
+aggregation_strategy,f1,precision,recall
+simple,0.984,1.0,0.969
+first,0.984,1.0,0.969
+max,0.915,1.0,0.844
